@@ -23,8 +23,6 @@ Useful **edge bindings**:
 
 Settings P. -> Preferences -> Elementary Config -> More -> **Rendering** -> select OpenGL/OpenGL-ES then restart Enlightenment
 
-Settings P. -> Apps -> **Startup Applications** -> System -> Select NetworkManager Applet -> then “Apply” and restart Enlightenment (logout then login again if it doesn't show up on the shelf)
-
 Advanced users may also need to autostart additional services like:
 1. Certificate and Key Storage 
 2. Secret Storage Service
