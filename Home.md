@@ -25,7 +25,7 @@ Settings P. -> Preferences -> Elementary Config -> More -> **Rendering** -> sele
 
 Advanced users may also need to autostart additional services like:
 
-1. Certificate and Key Storage 
+1. Certificate and Key Storage
 2. Secret Storage Service
 3. SSH Key Agent
 
