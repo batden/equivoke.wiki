@@ -35,10 +35,6 @@ Look and feel of **Qt applications**:
 
 * Run Qt5 Settings then select “gtk2” in Appearance -> Style
 
-* Settings P. -> Advanced -> Environment variables: Add _QT_STYLE_OVERRIDE_ in the first box and _qt5ct_ in the next one
-
-* Settings P. -> Advanced -> Environment variables: Also add _QT_QPA_PLATFORMTHEME_ in the first box and _qt5ct_ in the next one
-
 Preferred **fonts**: Settings P. -> Look -> Fonts -> Fonts Settings -> Noto Sans
 
 Preferred **theme**: Settings P. -> Look -> GTK Applications -> Arc-Dark
